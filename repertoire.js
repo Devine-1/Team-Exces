@@ -10,9 +10,9 @@ const FICHES = [
     url: "https://devine-1.github.io/La_petite_dague/index.html" },
   { nom: "Anarchy 2.0",
     url: "https://devine-1.github.io/Fiche-Anarchy-2.0/" },
-  { nom: "Le Chaosss",
+  { nom: "Le Chaosss 3.1",
     url: "https://devine-1.github.io/Fiche-de-personnage-JDR/" },
-  { nom: "Donjons & Dragons (2014)",
+  { nom: "Donjons & Dragons 2.0 (2014)",
     url: "https://devine-1.github.io/La-Table-du-Dragon/index.html" }
 ];
 
